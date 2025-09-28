@@ -1,0 +1,6 @@
+{
+  "name": "Upcoming Event Sensor",
+  "homeassistant": "2024.5.0",
+  "domains": ["sensor"],
+  "country": "US"
+}

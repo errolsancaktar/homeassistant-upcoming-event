@@ -1,0 +1,12 @@
+{
+  "domain": "upcoming_event",
+  "name": "Upcoming Event",
+  "config_flow": true,
+  "documentation": "https://www.example.com/upcoming_event_docs",
+  "issue_tracker": "https://www.example.com/upcoming_event_issues",
+  "integration_type": "helper",
+  "dependencies": [],
+  "codeowners": ["@errolsancaktar"],
+  "requirements": ["icalendar==5.0.10", "aiohttp"],
+  "version": "1.0.0"
+}
